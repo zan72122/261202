@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>あさがおの おにわ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="garden-canvas" aria-label="Garden"></canvas>
+
+    <!-- Pure icon-only controls (zero text) -->
+    <div id="controls" aria-hidden="false">
+      <button id="btn-sound" class="icon-btn" type="button" aria-label="Sound">
+        <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+      </button>
+
+      <button id="btn-reset" class="icon-btn hidden" type="button" aria-label="Restart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+          <polyline points="3 3 3 8 8 8"></polyline>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="textures.js"></script>
+  <script src="particles.js"></script>
+  <script src="objects.js"></script>
+  <script src="vines.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

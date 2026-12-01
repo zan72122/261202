@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>すなば の かわ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="game-canvas"></canvas>
+    <div id="controls">
+      <button id="btn-sound" class="icon-btn" type="button" aria-label="Sound">
+        <svg class="ico-sound-on" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 11.5h4.2L15 6.8v14.4l-5.8-4.7H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="currentColor" fill-opacity="0.22"/>
+          <path d="M19 10.5a5 5 0 0 1 0 7"/>
+          <path d="M21.8 7.8a8.8 8.8 0 0 1 0 12.4"/>
+        </svg>
+        <svg class="ico-sound-off" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+          <path d="M5 11.5h4.2L15 6.8v14.4l-5.8-4.7H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="currentColor" fill-opacity="0.16"/>
+          <path d="M19 11l5.5 6M24.5 11L19 17"/>
+        </svg>
+      </button>
+      <button id="btn-reset" class="icon-btn" type="button" aria-label="Reset">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21.5 13.5a7.5 7.5 0 1 1-2.1-5.2"/>
+          <path d="M21.5 5.8v4.7h-4.7"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/sandSim.js"></script>
+  <script defer src="js/props.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
